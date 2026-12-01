@@ -8,7 +8,7 @@ Ini adalah repo untuk pengumpulan tugas devsecops
 | 1 | Tugas_01 | [Lihat tugas](Tugas_01/Tugas01_DevOps_Toimul.md) |
 | 2 | Tugas_02 | [Lihat tugas](Tugas_02/Tugas02_DevOps_Toimul.md) |
 | 3 | Tugas_03 | [Lihat tugas](Tugas_03/Tugas03_Compose_Praktikum_Toimul.md) |
-| 4 | Tugas_03_CS | [Lihat tugas](Tugas_03_CS/Tugas03_Revisi_CheatSheet_Toimul.md) |
+| 4 | Tugas_03_Revisi | [Lihat tugas](Tugas_03_CS/Tugas03_Revisi_CheatSheet_Toimul.md) |
 | 5 | Tugas_04 | [Lihat tugas](Tugas_04/Tugas04_DevOps_Toimul.md) |
 | 6 | Tugas_05 | [Lihat tugas](Tugas_05/Tugas05_DevOps_Toimul.md) |
 | 7 | Tugas_06 | [Lihat tugas](Tugas_06/Tugas06_Bab6_Toimul.md) |
