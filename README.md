@@ -15,4 +15,5 @@ Ini adalah repo untuk pengumpulan tugas devsecops
 | 8 | Tugas_07 | [Lihat tugas](Tugas_07/Tugas07_Bab7_Toimul.md) |
 | 9 | Tugas_PMB | [Lihat tugas](Tugas_PMB/Tugas06_PMB_Devsecops_Toimul.md) |
 | 10 | Dashboard_Axon_Sales | [Lihat proyek Axon](https://github.com/ghaziai/Dashboard_Axon_Sales) |
-| 11 | Video Tugas (YouTube) | [Tonton video](https://youtu.be/yyOC17OEXLo) |
+| 11 | Video Soal E (YouTube) | [Tonton video](https://youtu.be/yyOC17OEXLo) |
+| 12 | Video Axon Sales (YouTube) | [Tonton video](https://youtu.be/97bWUtzi9LI) |
