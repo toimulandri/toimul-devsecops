@@ -1,5 +1,7 @@
 # toimul-devsecops
 Ini adalah repo untuk pengumpulan tugas devsecops
+Nama: Toimul Setyo Andri
+NRP : 3126640021
 
 ## Daftar Tugas
 
@@ -17,3 +19,5 @@ Ini adalah repo untuk pengumpulan tugas devsecops
 | 10 | Dashboard_Axon_Sales | [Lihat proyek Axon](https://github.com/ghaziai/Dashboard_Axon_Sales) |
 | 11 | Video Soal E (YouTube) | [Tonton video](https://youtu.be/yyOC17OEXLo) |
 | 12 | Video Axon Sales (YouTube) | [Tonton video](https://youtu.be/97bWUtzi9LI) |
+| 13 | Tugas_07 | [Lihat tugas](Tugas_08/Tugas08_Bab8_Toimul.md) |
+| 14 | Tugas_07 | [Lihat tugas](Tugas_09/Tugas09_Bab9_Toimul.md) |
