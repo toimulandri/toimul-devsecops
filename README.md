@@ -1,7 +1,7 @@
 # toimul-devsecops
 Ini adalah repo untuk pengumpulan tugas devsecops
-Nama: Toimul Setyo Andri
-NRP : 3126640021
+| Nama | Toimul Setyo Andri |
+| NRP  | 3126640021 |
 
 ## Daftar Tugas
 
